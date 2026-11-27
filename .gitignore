@@ -35,3 +35,19 @@ Thumbs.db
 /storage/customer-test-results.json
 
 /storage/redesign-test-results.json
+
+/.agents/
+/.ai/
+/.claude/
+/AGENTS.md
+/CLAUDE.md
+/.mcp.json
+/boost.json
+.env.*
+!.env.example
+/bootstrap/cache/*.php
+/database/*.sqlite*
+/storage/*
+!/storage/app/
+!/storage/framework/
+!/storage/logs/
